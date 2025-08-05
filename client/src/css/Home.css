@@ -1,0 +1,165 @@
+.home-div {
+    min-height: 100vh;
+    background: #1a1d29;
+    padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #ffffff;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 70px;
+    color: #ffffff;
+}
+
+.header-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.table-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-input {
+    background: #2a2f3f;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    padding: 8px 12px;
+    width: 300px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.search-input::placeholder {
+    color: #6b7280;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.table-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Table */
+.table-container {
+    background: #2a2f3f;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #374151;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table thead {
+    background: #232937;
+}
+
+.info-table th {
+    text-align: left;
+    padding: 16px;
+    font-weight: 500;
+    color: #d1d5db;
+    font-size: 14px;
+    border-bottom: 1px solid #374151;
+}
+
+.info-table tbody tr {
+    border-bottom: 1px solid #374151;
+    transition: background-color 0.2s;
+}
+
+.info-table tbody tr:hover {
+    background: #374151;
+}
+
+.info-table td {
+    padding: 16px;
+    color: #ffffff;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.item-cell {
+    display: flex;
+    align-items: center;
+}
+
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.item-icon {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .table-header {
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .header-controls {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .table-controls {
+        flex-direction: column;
+        gap: 12px;
+        align-items: stretch;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .table-actions {
+        justify-content: flex-end;
+    }
+
+    .info-table {
+        font-size: 12px;
+    }
+
+    .info-table th,
+    .info-table td {
+        padding: 12px 8px;
+    }
+
+    .item-icon {
+        width: 24px;
+        height: 24px;
+    }
+}
